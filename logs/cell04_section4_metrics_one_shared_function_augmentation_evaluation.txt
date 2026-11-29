@@ -1,0 +1,2 @@
+metric unit tests PASSED: identical -> PSNR 100.0 dB, SSIM 1.0 | sigma=0.05 noise -> PSNR 26.03 dB (expected 26.02), SSIM 0.508
+[validation] noisy input: PSNR 29.2133 dB | SSIM 0.5898

@@ -1,0 +1,2 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+pairs 230 | physical scenes 39 | TRAIN 158 pairs / 25 scenes | DEV 20 / 5 | VALIDATION 52 / 9

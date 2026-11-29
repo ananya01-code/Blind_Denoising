@@ -1,0 +1,5 @@
+Method,SIDD-CC PSNR,SIDD-CC margin over BM3D,DND PSNR (server),DND SSIM (server),DND margin over BM3D
+Noisy input,29.2133,-8.737,,,
+BM3D (blind sigma x tuned scale),37.9504,0.0,37.6297,0.9342,0.0
+"DnCNN (public pretrained, KAIR)",35.1107,-2.84,32.4294,0.7896,-5.2
+Residual U-Net (ours),40.8718,2.921,39.285,0.9492,1.655

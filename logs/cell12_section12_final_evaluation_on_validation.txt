@@ -1,0 +1,37 @@
+
+=== TABLE 1 — SIDD-CC held-out validation (proposal's four methods) ===
+Method                                       PSNR(8-bit) PSNR(float)     SSIM
+Noisy input                                      29.2133     29.2133   0.5898
+BM3D (blind sigma x tuned scale)                 37.9504     38.0077   0.9352
+DnCNN (public pretrained, KAIR)                  35.1107     35.1382   0.8630
+Residual U-Net (ours)                            40.8718     40.9833   0.9526
+
+--- supplementary ---
+Method                                       PSNR(8-bit) PSNR(float)     SSIM
+BM3D (oracle sigma, uses GT)                     33.1004     33.1189   0.7909
+BM3D (blind, untuned)                            29.6636     29.6733   0.6130
+DnCNN-BN trained by us                           30.0957     30.1051   0.6420
+Residual U-Net + 8x TTA                          41.0988     41.2167   0.9554
+
+=== O2: margins in dB (criterion: U-Net >= +1.0 over BM3D) ===
+Residual U-Net (ours) minus BM3D (blind sigma x tuned scale): +2.921 dB | wins 52/52 | 95% CI blocks [+2.51,+3.35] | scenes (9) [+2.26,+3.60]
+Residual U-Net (ours) minus BM3D (oracle sigma, uses GT): +7.771 dB | wins 52/52 | 95% CI blocks [+6.93,+8.63] | scenes (9) [+5.72,+9.26]
+Residual U-Net (ours) minus DnCNN (public pretrained, KAIR): +5.761 dB | wins 52/52 | 95% CI blocks [+5.12,+6.42] | scenes (9) [+4.37,+6.74]
+Residual U-Net (ours) minus Noisy input: +11.658 dB | wins 52/52 | 95% CI blocks [+10.66,+12.68] | scenes (9) [+9.11,+13.48]
+--- other margins ---
+DnCNN (public pretrained, KAIR) minus BM3D (blind sigma x tuned scale): -2.840 dB | wins 0/52 | 95% CI blocks [-3.21,-2.48] | scenes (9) [-3.50,-1.88]
+DnCNN (public pretrained, KAIR) minus Noisy input: +5.897 dB | wins 52/52 | 95% CI blocks [+5.38,+6.40] | scenes (9) [+4.46,+6.93]
+BM3D (blind sigma x tuned scale) minus Noisy input: +8.737 dB | wins 52/52 | 95% CI blocks [+7.94,+9.51] | scenes (9) [+6.56,+10.07]
+DnCNN-BN trained by us minus BM3D (blind sigma x tuned scale): -7.855 dB | wins 0/52 | 95% CI blocks [-8.51,-7.15] | scenes (9) [-8.89,-6.05]
+
+=== O4: PSNR (8-bit) by measured noise level (Q1 = lowest noise ... Q4 = highest) ===
+Group   n       noise std     Noisy input BM3D (blind sig DnCNN (public p Residual U-Net    U-BM3D   pub-BM3D
+Q1     13 0.0103-0.0246          34.488          41.704          39.242          43.461   +1.758     -2.462
+Q2     13 0.0250-0.0327          30.576          38.819          36.783          41.031   +2.212     -2.036
+Q3     13 0.0327-0.0415          28.285          38.147          34.837          41.732   +3.585     -3.310
+Q4     13 0.0415-0.1302          23.505          33.132          29.581          37.262   +4.130     -3.551
+
+=== GATES ===
+Gate 0/1: metric unit tests PASS | noisy row computed | BM3D above noisy: PASS
+Gate 2: public/baseline DnCNN evaluated: PASS | U-Net trained & evaluated: PASS
+Gate 3: +1 dB criterion evaluated: U-Net - BM3D = +2.921 dB -> MET | DND: requires official server (see DND cell)

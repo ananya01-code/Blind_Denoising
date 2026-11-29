@@ -1,0 +1,13 @@
+/tmp/ipykernel_50/1736180866.py:5: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  x = torch.from_numpy(np.ascontiguousarray(img_u8)).permute(2, 0, 1).float().div(255).unsqueeze(0)
+  full-res 1/52 (0.6 min)
+  full-res 11/52 (4.0 min)
+  full-res 21/52 (7.1 min)
+  full-res 31/52 (11.3 min)
+  full-res 41/52 (14.5 min)
+  full-res 51/52 (17.7 min)
+
+Full-resolution PSNR over ALL pixels of the held-out images (BM3D omitted: too slow at 12 MP)
+  Noisy input                        28.5613 dB
+  Residual U-Net (ours)              40.5519 dB
+  DnCNN (public pretrained, KAIR)    34.3033 dB

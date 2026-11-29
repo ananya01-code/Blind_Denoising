@@ -1,0 +1,10 @@
+BM3D scale tuning on held-out DEV patches (PSNR): {1.0: 30.053, 1.5: 30.706, 2.0: 31.603, 2.5: 32.691, 3.0: 33.908, 4.0: 36.263, 5.0: 37.74, 6.0: 38.401, 8.0: 38.775}
+chosen global BM3D scale factor: 8.0
+BM3D runtime: 6.8 s per 256x256 block (1 core)
+BM3D oracle: 5.1 min
+BM3D (oracle) PSNR 33.1004 SSIM 0.7909
+BM3D blind: 5.0 min
+BM3D (blind ) PSNR 29.6636 SSIM 0.6130
+BM3D tuned: 5.0 min
+BM3D (tuned ) PSNR 37.9504 SSIM 0.9352
+GATE 1 (BM3D above noisy input): PASS

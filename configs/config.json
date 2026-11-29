@@ -1,0 +1,77 @@
+{
+  "seed": 42,
+  "patch": 256,
+  "pool_crops_per_image": 48,
+  "val_frac_groups": 0.2,
+  "dev_frac_groups": 0.12,
+  "bm3d": {
+    "scales": [
+      1.0,
+      1.5,
+      2.0,
+      2.5,
+      3.0,
+      4.0,
+      5.0,
+      6.0,
+      8.0
+    ],
+    "n_tune_patches": 16,
+    "tune_patch": 128,
+    "profile": "np (package default)"
+  },
+  "unet": {
+    "loss": "psnr",
+    "lr": 0.0006,
+    "lr_min": 1e-06,
+    "warmup": 500,
+    "sched": "cosine",
+    "amp": true,
+    "ema": 0.999,
+    "clip": 1.0,
+    "bs": 16,
+    "betas": [
+      0.9,
+      0.9
+    ],
+    "wd": 0.0,
+    "eval_every": 500,
+    "save_every": 500,
+    "gate_iter": 1500,
+    "gate_gain": 1.0,
+    "budget_min": 75
+  },
+  "dncnn_bn": {
+    "loss": "mse",
+    "lr": 0.001,
+    "sched": "plateau",
+    "amp": true,
+    "bs": 16,
+    "epoch_len": 92,
+    "epochs": 30,
+    "patience": 7,
+    "gate_epoch": 8,
+    "gate_ratio": 0.85
+  },
+  "nafnet": {
+    "loss": "psnr",
+    "lr": 0.0006,
+    "lr_min": 1e-06,
+    "warmup": 500,
+    "sched": "cosine",
+    "amp": true,
+    "ema": 0.999,
+    "clip": 1.0,
+    "bs": 16,
+    "betas": [
+      0.9,
+      0.9
+    ],
+    "wd": 0.0,
+    "eval_every": 500,
+    "save_every": 500,
+    "gate_iter": 1500,
+    "gate_gain": 1.0,
+    "budget_min": 75
+  }
+}

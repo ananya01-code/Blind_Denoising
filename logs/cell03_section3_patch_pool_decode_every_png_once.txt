@@ -1,0 +1,2 @@
+built pool in 1.7 min
+train pool: (7584, 3, 256, 256) 2.98 GB | val crops: (52, 256, 256, 3)

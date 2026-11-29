@@ -1,0 +1,4 @@
+{"_note": "PSNR/SSIM typed from the official DND server results page (sRGB track); screenshot in results/dnd_server_scores.png",
+ "unet":  [39.285, 0.9492],
+ "bm3d":  [37.6297, 0.9342],
+ "dncnn": [32.4294, 0.7896]}

@@ -1,0 +1,15 @@
+# Tested on Kaggle: Python 3.13, PyTorch 2.11.0+cu130, Tesla T4
+torch
+numpy
+scipy
+scikit-image
+matplotlib
+pandas
+pillow
+h5py
+joblib
+bm3d
+huggingface_hub
+jupyter
+nbconvert
+ipykernel

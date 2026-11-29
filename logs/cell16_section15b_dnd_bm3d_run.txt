@@ -1,0 +1,11 @@
+  [bm3d] DND image 5/50 (33.7 min)
+  [bm3d] DND image 10/50 (67.2 min)
+  [bm3d] DND image 15/50 (101.3 min)
+  [bm3d] DND image 20/50 (135.3 min)
+  [bm3d] DND image 25/50 (168.6 min)
+  [bm3d] DND image 30/50 (201.9 min)
+  [bm3d] DND image 35/50 (234.9 min)
+  [bm3d] DND image 40/50 (267.7 min)
+  [bm3d] DND image 45/50 (301.4 min)
+  [bm3d] DND image 50/50 (334.5 min)
+[bm3d] done -> /kaggle/working/Blind_Denoising_v2/DND_bm3d_bundled.zip

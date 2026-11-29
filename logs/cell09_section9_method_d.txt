@@ -1,0 +1,46 @@
+ResUNet params: 1928483
+measured 0.209 s/iter -> 21500 iterations (~75 min)
+[U_resunet_final] it    500/21500 | loss -7.3256 | dev PSNR raw 35.470 ema 35.977 (noisy 29.663) | lr 6.00e-04 | 1.8 min, ETA 76.0 min
+[U_resunet_final] it   1000/21500 | loss -8.7656 | dev PSNR raw 37.130 ema 37.880 (noisy 29.663) | lr 5.99e-04 | 3.6 min, ETA 72.8 min
+[U_resunet_final] it   1500/21500 | loss -9.0458 | dev PSNR raw 37.473 ema 38.822 (noisy 29.663) | lr 5.97e-04 | 5.3 min, ETA 70.6 min
+[U_resunet_final] it   2000/21500 | loss -9.1754 | dev PSNR raw 38.536 ema 39.391 (noisy 29.663) | lr 5.93e-04 | 7.0 min, ETA 68.6 min
+[U_resunet_final] it   2500/21500 | loss -9.2719 | dev PSNR raw 39.325 ema 39.732 (noisy 29.663) | lr 5.87e-04 | 8.8 min, ETA 66.8 min
+[U_resunet_final] it   3000/21500 | loss -9.3341 | dev PSNR raw 39.169 ema 39.938 (noisy 29.663) | lr 5.79e-04 | 10.5 min, ETA 64.9 min
+[U_resunet_final] it   3500/21500 | loss -9.3365 | dev PSNR raw 39.562 ema 40.120 (noisy 29.663) | lr 5.70e-04 | 12.3 min, ETA 63.1 min
+[U_resunet_final] it   4000/21500 | loss -9.4128 | dev PSNR raw 39.061 ema 40.253 (noisy 29.663) | lr 5.60e-04 | 14.0 min, ETA 61.3 min
+[U_resunet_final] it   4500/21500 | loss -9.4640 | dev PSNR raw 39.891 ema 40.372 (noisy 29.663) | lr 5.48e-04 | 15.8 min, ETA 59.5 min
+[U_resunet_final] it   5000/21500 | loss -9.5189 | dev PSNR raw 39.575 ema 40.454 (noisy 29.663) | lr 5.35e-04 | 17.5 min, ETA 57.8 min
+[U_resunet_final] it   5500/21500 | loss -9.5073 | dev PSNR raw 39.684 ema 40.511 (noisy 29.663) | lr 5.20e-04 | 19.3 min, ETA 56.0 min
+[U_resunet_final] it   6000/21500 | loss -9.5443 | dev PSNR raw 39.809 ema 40.556 (noisy 29.663) | lr 5.04e-04 | 21.0 min, ETA 54.2 min
+[U_resunet_final] it   6500/21500 | loss -9.5660 | dev PSNR raw 40.306 ema 40.586 (noisy 29.663) | lr 4.87e-04 | 22.7 min, ETA 52.5 min
+[U_resunet_final] it   7000/21500 | loss -9.5584 | dev PSNR raw 39.904 ema 40.637 (noisy 29.663) | lr 4.69e-04 | 24.5 min, ETA 50.7 min
+[U_resunet_final] it   7500/21500 | loss -9.5771 | dev PSNR raw 40.435 ema 40.692 (noisy 29.663) | lr 4.50e-04 | 26.2 min, ETA 49.0 min
+[U_resunet_final] it   8000/21500 | loss -9.6283 | dev PSNR raw 40.337 ema 40.747 (noisy 29.663) | lr 4.30e-04 | 28.0 min, ETA 47.2 min
+[U_resunet_final] it   8500/21500 | loss -9.6490 | dev PSNR raw 40.482 ema 40.811 (noisy 29.663) | lr 4.10e-04 | 29.7 min, ETA 45.5 min
+[U_resunet_final] it   9000/21500 | loss -9.6549 | dev PSNR raw 40.278 ema 40.824 (noisy 29.663) | lr 3.89e-04 | 31.5 min, ETA 43.7 min
+[U_resunet_final] it   9500/21500 | loss -9.6442 | dev PSNR raw 40.140 ema 40.863 (noisy 29.663) | lr 3.67e-04 | 33.2 min, ETA 42.0 min
+[U_resunet_final] it  10000/21500 | loss -9.6666 | dev PSNR raw 40.202 ema 40.873 (noisy 29.663) | lr 3.45e-04 | 35.0 min, ETA 40.2 min
+[U_resunet_final] it  10500/21500 | loss -9.6708 | dev PSNR raw 40.597 ema 40.889 (noisy 29.663) | lr 3.23e-04 | 36.7 min, ETA 38.5 min
+[U_resunet_final] it  11000/21500 | loss -9.6980 | dev PSNR raw 40.506 ema 40.903 (noisy 29.663) | lr 3.01e-04 | 38.5 min, ETA 36.7 min
+[U_resunet_final] it  11500/21500 | loss -9.7325 | dev PSNR raw 40.767 ema 40.943 (noisy 29.663) | lr 2.78e-04 | 40.2 min, ETA 35.0 min
+[U_resunet_final] it  12000/21500 | loss -9.7234 | dev PSNR raw 40.417 ema 40.955 (noisy 29.663) | lr 2.56e-04 | 41.9 min, ETA 33.2 min
+[U_resunet_final] it  12500/21500 | loss -9.7248 | dev PSNR raw 40.681 ema 40.975 (noisy 29.663) | lr 2.34e-04 | 43.7 min, ETA 31.4 min
+[U_resunet_final] it  13000/21500 | loss -9.7265 | dev PSNR raw 40.627 ema 40.996 (noisy 29.663) | lr 2.12e-04 | 45.4 min, ETA 29.7 min
+[U_resunet_final] it  13500/21500 | loss -9.7377 | dev PSNR raw 40.812 ema 41.021 (noisy 29.663) | lr 1.91e-04 | 47.2 min, ETA 27.9 min
+[U_resunet_final] it  14000/21500 | loss -9.7419 | dev PSNR raw 41.063 ema 41.025 (noisy 29.663) | lr 1.71e-04 | 48.9 min, ETA 26.2 min
+[U_resunet_final] it  14500/21500 | loss -9.7601 | dev PSNR raw 40.803 ema 41.037 (noisy 29.663) | lr 1.51e-04 | 50.7 min, ETA 24.5 min
+[U_resunet_final] it  15000/21500 | loss -9.7620 | dev PSNR raw 40.677 ema 41.071 (noisy 29.663) | lr 1.32e-04 | 52.4 min, ETA 22.7 min
+[U_resunet_final] it  15500/21500 | loss -9.7851 | dev PSNR raw 40.909 ema 41.089 (noisy 29.663) | lr 1.14e-04 | 54.1 min, ETA 21.0 min
+[U_resunet_final] it  16000/21500 | loss -9.7769 | dev PSNR raw 41.076 ema 41.109 (noisy 29.663) | lr 9.68e-05 | 55.9 min, ETA 19.2 min
+[U_resunet_final] it  16500/21500 | loss -9.7945 | dev PSNR raw 41.162 ema 41.139 (noisy 29.663) | lr 8.10e-05 | 57.6 min, ETA 17.5 min
+[U_resunet_final] it  17000/21500 | loss -9.7878 | dev PSNR raw 40.982 ema 41.148 (noisy 29.663) | lr 6.64e-05 | 59.4 min, ETA 15.7 min
+[U_resunet_final] it  17500/21500 | loss -9.8056 | dev PSNR raw 41.053 ema 41.157 (noisy 29.663) | lr 5.31e-05 | 61.1 min, ETA 14.0 min
+[U_resunet_final] it  18000/21500 | loss -9.7841 | dev PSNR raw 41.100 ema 41.163 (noisy 29.663) | lr 4.11e-05 | 62.9 min, ETA 12.2 min
+[U_resunet_final] it  18500/21500 | loss -9.8071 | dev PSNR raw 41.144 ema 41.175 (noisy 29.663) | lr 3.07e-05 | 64.6 min, ETA 10.5 min
+[U_resunet_final] it  19000/21500 | loss -9.8175 | dev PSNR raw 41.153 ema 41.168 (noisy 29.663) | lr 2.17e-05 | 66.3 min, ETA 8.7 min
+[U_resunet_final] it  19500/21500 | loss -9.8431 | dev PSNR raw 41.271 ema 41.181 (noisy 29.663) | lr 1.43e-05 | 68.1 min, ETA 7.0 min
+[U_resunet_final] it  20000/21500 | loss -9.8173 | dev PSNR raw 41.232 ema 41.198 (noisy 29.663) | lr 8.52e-06 | 69.8 min, ETA 5.2 min
+[U_resunet_final] it  20500/21500 | loss -9.8226 | dev PSNR raw 41.201 ema 41.207 (noisy 29.663) | lr 4.35e-06 | 71.6 min, ETA 3.5 min
+[U_resunet_final] it  21000/21500 | loss -9.8284 | dev PSNR raw 41.201 ema 41.206 (noisy 29.663) | lr 1.84e-06 | 73.3 min, ETA 1.7 min
+[U_resunet_final] it  21500/21500 | loss -9.8173 | dev PSNR raw 41.197 ema 41.206 (noisy 29.663) | lr 1.00e-06 | 75.1 min, ETA 0.0 min
+[U_resunet_final] done -> /kaggle/working/Blind_Denoising_v2/checkpoints/U_resunet_final/final.pth

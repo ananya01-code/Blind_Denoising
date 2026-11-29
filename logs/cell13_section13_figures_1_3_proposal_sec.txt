@@ -1,0 +1,2 @@
+12 smallest-margin SIDD-CC cases (U-Net minus BM3D, dB): [0.27 0.53 0.65 0.88 1.   1.01 1.27 1.32 1.53 1.68 1.71 1.79]
+category counts (heuristic): {'over-smoothing / texture loss': 8, 'structured artefacts': 4}

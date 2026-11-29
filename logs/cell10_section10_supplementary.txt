@@ -1,0 +1,10 @@
+[A_dncnn_bn_final] ep  1 | train 0.010186 | dev 0.002258 | dev PSNR 29.202 | lr 0.00100 | 0.8 min
+[A_dncnn_bn_final] ep  2 | train 0.001915 | dev 0.002238 | dev PSNR 29.353 | lr 0.00100 | 1.5 min
+[A_dncnn_bn_final] ep  3 | train 0.001838 | dev 0.002231 | dev PSNR 29.158 | lr 0.00100 | 2.3 min
+[A_dncnn_bn_final] ep  4 | train 0.001753 | dev 0.002144 | dev PSNR 29.769 | lr 0.00100 | 3.0 min
+[A_dncnn_bn_final] ep  5 | train 0.001463 | dev 0.002011 | dev PSNR 30.137 | lr 0.00100 | 3.7 min
+[A_dncnn_bn_final] ep  6 | train 0.001528 | dev 0.002086 | dev PSNR 29.810 | lr 0.00100 | 4.5 min
+[A_dncnn_bn_final] ep  7 | train 0.001366 | dev 0.002064 | dev PSNR 29.914 | lr 0.00100 | 5.2 min
+[A_dncnn_bn_final] ep  8 | train 0.001381 | dev 0.001900 | dev PSNR 30.769 | lr 0.00100 | 6.0 min
+GATE FAILED: dev MSE 0.001900 is not below 0.85x noisy MSE (0.002199). Model is stuck near the identity (the same failure as original Experiment 1). Change A_seed and rerun.
+[A_dncnn_bn_final] done -> /kaggle/working/Blind_Denoising_v2/checkpoints/A_dncnn_bn_final/best.pth
