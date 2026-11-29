@@ -1,7 +1,7 @@
 # Blind Denoising of Real Sensor Noise — CS-UCS532 P01 (Open Challenge)
 
 **Problem statement (P01):** Real camera noise is signal-dependent, not the Gaussian kind textbooks assume. Train on real noisy-clean pairs, then see whether it survives a second, unseen camera.
-Author (individual submission): Ananya Yadav, Roll No. 1024030299. Proposal: `docs/proposal.pdf`. Report: `docs/report.pdf`. Slides: `docs/slides.pptx`.
+Author (individual submission): Ananya Yadav, Roll No. 1024030299
 Repo: https://github.com/ananya01-code/Blind_Denoising
 
 ## Problem
@@ -38,10 +38,10 @@ U-Net minus BM3D: **+2.92 dB** on SIDD-CC (95% CI over blocks [+2.51, +3.35], ov
 
 ## Changes from the proposal (honest summary)
 - **Gates passed:** metric unit tests, BM3D above noisy input, public DnCNN evaluated, U-Net trained and evaluated, +1 dB criterion evaluated, DND scores obtained for BM3D, DnCNN and U-Net.
-- **Dataset change (most important):** the proposal planned SIDD-Medium (sRGB) for training and the official SIDD validation split for testing. We instead used SIDD-CC (a 230-pair SIDD subset on Hugging Face) with our own scene-level split (train 158 / dev 20 / validation 52 pairs). Reason: the SIDD-Medium download and training were not practical within the available Kaggle compute. Consequently "SIDD validation" in the proposal corresponds to "SIDD-CC held-out validation" here, and our SIDD numbers are not comparable with published SIDD benchmark scores.
+- **Dataset change :** the proposal planned SIDD-Medium (sRGB) for training and the official SIDD validation split for testing. We instead used SIDD-CC (a 230-pair SIDD subset on Hugging Face) with our own scene-level split (train 158 / dev 20 / validation 52 pairs). Reason: the SIDD-Medium download and training were not practical within the available Kaggle compute. Consequently "SIDD validation" in the proposal corresponds to "SIDD-CC held-out validation" here, and our SIDD numbers are not comparable with published SIDD benchmark scores.
 - **Direction declared on 18 Oct:** (a) smaller margin on DND than in-camera and (b) larger margin for noisier inputs. Both held (+1.66 vs +2.92 dB; +1.76 to +4.13 dB). The hypothesis was not changed after seeing results.
 - **BM3D tuning:** the chosen scale (8.0) is the largest in the grid and the dev curve was still rising, so BM3D may be slightly under-tuned (same scale used on DND).
-- **Dropped / not done:** the optional 4th DND submission (noisy input); the DnCNN-BN baseline trained by us failed its convergence gate and is excluded from conclusions; NAFNet-S variant not run; one model, one seed.
+- **Dropped :** the optional 4th DND submission (noisy input); the DnCNN-BN baseline trained by us failed its convergence gate and is excluded from conclusions; NAFNet-S variant not run; one model, one seed.
 - DND outputs were bundled with an equivalent re-implementation of the kit's bundler (same file format), because the kit's loop calls the denoiser 4x per crop and breaks on current numpy.
 
 ## Limitations
